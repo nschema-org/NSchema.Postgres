@@ -6,7 +6,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 NSchema.Postgres is the PostgreSQL provider for [NSchema](https://github.com/nschema-org/NSchema), a schema-migration framework. It plugs PostgreSQL-specific implementations of NSchema's `IDatabaseIntrospector` (introspection) and `SqlDialect` (DDL generation) into the host application via `NSchemaApplicationBuilder.UsePostgres(...)`.
 
-Target framework: `net10.0`. C# `LangVersion=latest` with nullable reference types and `TreatWarningsAsErrors=true`.
+Target frameworks: `net10.0` and `net11.0`. C# `LangVersion=latest` with nullable reference types and `TreatWarningsAsErrors=true`.
 
 ## Commands
 
